@@ -1,16 +1,15 @@
-
-
 <h1 align="center">Peter Leonard Paul Asirvatham</h1>
 
-<h3 align="center">Cloud Architect | AIOps & SRE Observability | AWS Migration & Data Engineering | GenAI</h3>
+<h3 align="center">Cloud Architect & Java Full-Stack | AIOps & SRE Automation | Cloud Migration & Integration | AWS</h3>
 
 <p align="center">
-  <i>Modernizing enterprise systems into secure, scalable, cloud-native architectures on AWS</i>
+  <i>20+ years of Java full-stack platforms, cloud migration and integration, now focused on AIOps and SRE automation</i>
 </p>
 
 <p align="center">
   <img src="https://img.shields.io/badge/Experience-20%2B%20years-5F88E0?style=flat-square" alt="20+ years of experience"/>
   <img src="https://img.shields.io/badge/AWS%20Certified-3%20active-5F88E0?style=flat-square" alt="3 active AWS certifications"/>
+  <img src="https://img.shields.io/badge/Claude%20Certified-Developer%20Foundations-D97757?style=flat-square" alt="Claude Certified Developer – Foundations"/>
   <img src="https://img.shields.io/badge/Location-Alpharetta%2C%20GA-01143E?style=flat-square" alt="Alpharetta, GA"/>
 </p>
 
@@ -27,10 +26,11 @@
 ---
 
 -  Hi there, I'm **Peter**, a Senior Technical Architect at Hexaware Technologies
--  Passionate about cloud-native architecture, enterprise integration, and data engineering on AWS
--  Currently implementing AIOps for SRE observability and exploring GenAI/RAG on AWS and agentic AI
--  Always happy to collaborate on cloud modernization, integration, and data platforms
--  Open to conversations about **Cloud Architect, AIOps/SRE Observability, Cloud Migration, and Data Engineering** roles. See Connect below
+-  20+ years building Java-based full-stack platforms across the full SDLC, cloud migration and integration, still my primary area
+-  On top of that, my current and future focus is AIOps and SRE automation
+-  Currently architecting AIOps for SRE observability and building GenAI on Amazon Bedrock; Claude Certified Developer – Foundations
+-  Always happy to collaborate on Java full-stack, cloud migration, integration, and AIOps/SRE automation
+-  Open to conversations about **Cloud Architect, Java Full-Stack/Cloud Migration Architect, and AIOps & SRE Automation Architect** roles. See Connect below
 
 ###  About
 
@@ -41,7 +41,8 @@ Faith is at the center of my life. I try to live with purpose and to be salt and
 ###  Achievements
 
 -  **20+ years** in software, building enterprise systems since 2005
--  Delivered for clients across the **US, India, the Netherlands** (Amstelveen), **Denmark** (Copenhagen), and the **UK** (Cardiff, Wales)
+-  Delivered for clients across the **US, India, the Netherlands** (Amstelveen), **Denmark** (Copenhagen), and the **UK** (Cardiff), including short-term onsite client assignments in Europe
+-  **Claude Certified Developer – Foundations** (Anthropic, Nov 2026)
 -  **3 active AWS certifications** (GenAI Developer – Professional, Data Engineer – Associate, AI Practitioner), plus 5 earlier AWS, MuleSoft, and SAP certifications
 -  **Hexaware Learning Ambassador** and **Hexaware MVP**
 -  Recognized by **Hexavarsity Americas** (2026) for leadership, mentoring, and knowledge sharing
@@ -51,11 +52,11 @@ Faith is at the center of my life. I try to live with purpose and to be salt and
 
 ###  What I Do
 
-- **Cloud migration & modernization**: re-platforming legacy batch workloads onto AWS with CloudFormation, Docker, Step Functions, AWS Batch, ECS Fargate, and Glue
-- **Full-stack development**: Java, Spring Boot, microservices, REST APIs, JavaScript frameworks, and CI/CD
-- **Data engineering & integration**: ETL/ELT pipelines on Glue, Lambda, S3, RDS/Aurora, and DynamoDB, plus messaging with SQS, SNS, IBM MQ, Apache Storm, and MuleSoft
-- **AIOps & observability**: implementing dynamic thresholding, anomaly detection, and adaptive baselines using time-series analysis and z-score bands, along with alert correlation and noise reduction through alert-storm suppression, a service dependency graph, and time-window correlation
+- **Java full-stack development & SDLC**: full SDLC delivery with Java, Spring Boot, Spring Batch, microservices, REST APIs, Angular, TypeScript, and CI/CD
+- **Cloud migration & modernization**: migrating, rewriting, and re-platforming legacy web and batch workloads onto AWS with CloudFormation, Docker, Step Functions, AWS Batch, ECS Fargate, and Glue
+- **Integration & data pipelines**: ETL/ELT pipelines on Glue, Lambda, S3, RDS/Aurora, and DynamoDB, plus messaging with SQS, SNS, IBM MQ, and MuleSoft
 - **Migration strategy**: 7 Rs (rehost, replatform, refactor), AWS Migration Acceleration Program (MAP) practices, AWS DMS, and wave planning
+- **AIOps & SRE automation** (current focus): implementing dynamic thresholding, anomaly detection, and adaptive baselines using time-series analysis and z-score bands, along with alert correlation and noise reduction through alert-storm suppression, a service dependency graph, and time-window correlation, plus event-driven automated remediation
 - **Resilience & DR**: high availability with multi-AZ deployments, backup and restore, and RTO/RPO-driven disaster recovery
 - **GenAI / LLMOps**: Amazon Bedrock (Knowledge Bases, Prompt Management, Prompt Flows), RAG, vector databases, evaluation, and guardrails
 - **Technical leadership**: leading cross-functional teams across development, cloud, QA, AIOps, and data
@@ -68,7 +69,7 @@ End-to-end observability on AWS with AWS Distro for OpenTelemetry (ADOT), Amazon
 **Fannie Mae Investor Reporting: Cloud Microservices on AWS**<br/>
 Spring Boot microservices and REST APIs on ECS Fargate with SQS and DynamoDB; authentication and role-based access control; batch/ETL reporting workloads.
 
-**FleetCor Vendor & Payment Processing: Apache Storm + AWS**<br/>
+**FleetCor (now Corpay) Vendor & Payment Processing: Serverless Integration on AWS**<br/>
 Large-scale vendor processing with Apache Storm and Spring Batch; Lambda, SQS, and DynamoDB workflows; message-driven integrations.
 
 **SAP Commerce / MuleSoft Integration: Rodan + Fields & Greenlee**<br/>
@@ -82,6 +83,7 @@ SAP Commerce (Hybris) B2B/B2C integrations with Okta SSO, MuleSoft, SAP-PI order
 ###  Certifications
 
 <p align="left">
+  <a href="https://www.credly.com/badges/66b30f21-cbd7-4821-a8d3-d2888f6c0115"><img src="https://images.credly.com/size/120x120/images/f101c6ac-8a2d-4220-b381-70e3e6c364e3/blob" alt="Claude Certified Developer – Foundations" width="100"/></a>
   <img src="https://images.credly.com/size/120x120/images/52c6e5ac-9516-4944-a4df-e31b23c9bbf2/blob" alt="AWS Certified Generative AI Developer – Professional" width="100"/>
   <img src="https://images.credly.com/size/120x120/images/e5c85d7f-4e50-431e-b5af-fa9d9b0596e7/image.png" alt="AWS Certified Data Engineer – Associate" width="100"/>
   <img src="https://images.credly.com/size/120x120/images/4d4693bb-530e-4bca-9327-de07f3aa2348/image.png" alt="AWS Certified AI Practitioner" width="100"/>
@@ -89,6 +91,7 @@ SAP Commerce (Hybris) B2B/B2C integrations with Okta SSO, MuleSoft, SAP-PI order
 
 | Active | Issued |
 | --- | --- |
+| [Claude Certified Developer – Foundations](https://www.credly.com/badges/66b30f21-cbd7-4821-a8d3-d2888f6c0115) (Anthropic) | Nov 2026 |
 | AWS Certified Generative AI Developer – Professional | May 2026 |
 | AWS Certified AI Practitioner | Feb 2026 |
 | AWS Certified Data Engineer – Associate | Apr 2025 |
@@ -98,9 +101,9 @@ SAP Commerce (Hybris) B2B/B2C integrations with Okta SSO, MuleSoft, SAP-PI order
 
 | Certification | Issued |
 | --- | --- |
-| AWS Certified Solutions Architect – Professional | 2023 |
+| AWS Certified Solutions Architect – Professional | Jul 2023 |
 | MuleSoft Certified Developer | Oct 2021 |
-| AWS Certified Solutions Architect – Associate | 2021 |
+| AWS Certified Solutions Architect – Associate | Dec 2021 |
 | SAP Commerce Cloud 6.7 Developer | May 2019 |
 | SAP Certified Development Professional – SAP Hybris Commerce 6.2 Developer | May 2018 |
 
@@ -111,12 +114,12 @@ SAP Commerce (Hybris) B2B/B2C integrations with Okta SSO, MuleSoft, SAP-PI order
 | Period | Role | Company | Key clients / work |
 | --- | --- | --- | --- |
 | Jun 2022 – Present | Senior Technical Architect | Hexaware Technologies | Freddie Mac GOC AIOps for SRE observability (Jan 2026 – Present); Fannie Mae Investor Reporting, lead architect (May 2022 – Dec 2025) |
-| Sep 2017 – May 2022 | Technical Architect | Hexaware Technologies | FleetCor vendor & payment processing (Storm, Spring Batch, Lambda/SQS/DynamoDB); led offshore delivery |
+| Sep 2017 – May 2022 | Technical Architect | Hexaware Technologies | FleetCor (now Corpay) vendor & payment processing (Spring Batch, Lambda/SQS/DynamoDB); led offshore delivery from Chennai, India |
 | Jun 2014 – Aug 2017 | Senior Lead Engineer | BORN Group | SAP Commerce/Hybris: Rodan + Fields, Greenlee (Textron), Thomas Pink |
-| May 2013 – May 2014 | Technical Lead | Servion Global Solutions | Hilton Hotels IVR (Avaya, Spring, web services) |
-| Nov 2008 – May 2013 | Project Lead | CGI (formerly Logica) | ABN AMRO Bank IVR (Mar 2012 – May 2013, Amstelveen, NL); PostNord Travel Route Planner, migration lead (Feb 2009 – Mar 2012, Copenhagen, DK); UNFCCC carbon trading (Nov 2008 – Feb 2009, Cardiff, Wales) |
+| May 2013 – May 2014 | Technical Lead | Servion Global Solutions | Hilton Hotels IVR (Spring, REST) |
+| Nov 2008 – May 2013 | Project Lead | CGI (formerly Logica) | Chennai-based: ABN AMRO Bank IVR (May 2012 – May 2013; 6-month onsite in Amstelveen, NL); PostNord route planner, migration lead (Feb 2011 – May 2012; 3-month onsite in Copenhagen, DK); UNFCCC carbon trading (Nov 2008 – Feb 2011; 3-month onsite in Cardiff, UK) |
 | Sep 2007 – Oct 2008 | Team Lead | Merrill Lynch (now Bank of America) | Electronic trading / order management (Mumbai) |
-| Mar 2005 – Aug 2007 | Sr Software Engineer | Aspire Systems | Biz Apollo / Biz-2-Me rewards engine |
+| Mar 2005 – Aug 2007 | Senior Software Engineer | Aspire Systems | Biz Apollo / Biz-2-Me rewards engine |
 
 ###  Tech Stack
 
@@ -125,7 +128,6 @@ SAP Commerce (Hybris) B2B/B2C integrations with Okta SSO, MuleSoft, SAP-PI order
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
-![Apache Storm](https://img.shields.io/badge/Apache%20Storm-225593?style=for-the-badge&logo=apachestorm&logoColor=white)
 ![SAP Commerce](https://img.shields.io/badge/SAP%20Commerce-0FAAFF?style=for-the-badge&logo=sap&logoColor=white)
 ![MuleSoft](https://img.shields.io/badge/MuleSoft-00A0DF?style=for-the-badge)
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
@@ -147,12 +149,12 @@ SAP Commerce (Hybris) B2B/B2C integrations with Okta SSO, MuleSoft, SAP-PI order
 ![AWS CloudWatch](https://img.shields.io/badge/AWS-CloudWatch-FF9900?style=for-the-badge&labelColor=232F3E)
 ![AWS X-Ray](https://img.shields.io/badge/AWS-X--Ray-FF9900?style=for-the-badge&labelColor=232F3E)
 
-**AIOps skills:** anomaly detection · time-series analysis · z-score bands · alert correlation · SRE
+**AIOps skills:** anomaly detection · time-series analysis · z-score bands · alert correlation · automated remediation · SRE
 
 ###  Education
 
-- **Master of Computer Applications (MCA)**, MK University, Tamil Nadu, India
-- **Bachelor's in Computer Science**, MK University, Tamil Nadu, India
+- **Master of Computer Applications (MCA)**, The American College, Madurai Kamaraj University, Tamil Nadu, India
+- **Bachelor's in Computer Science**, Madurai Kamaraj University, Tamil Nadu, India
 - **Certificate in Theology (Evangelism and Discipleship)**, Global University India
 
 ###  Connect
