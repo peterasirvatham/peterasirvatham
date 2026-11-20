@@ -10,6 +10,7 @@
   <img src="https://img.shields.io/badge/Experience-20%2B%20years-5F88E0?style=flat-square" alt="20+ years of experience"/>
   <img src="https://img.shields.io/badge/AWS%20Certified-3%20active-5F88E0?style=flat-square" alt="3 active AWS certifications"/>
   <img src="https://img.shields.io/badge/Claude%20Certified-Developer%20Foundations-D97757?style=flat-square" alt="Claude Certified Developer – Foundations"/>
+  <img src="https://img.shields.io/badge/Claude%20Certified-Associate%20Foundations-D97757?style=flat-square" alt="Claude Certified Associate – Foundations"/>
   <img src="https://img.shields.io/badge/Location-Alpharetta%2C%20GA-01143E?style=flat-square" alt="Alpharetta, GA"/>
 </p>
 
@@ -83,18 +84,20 @@ SAP Commerce (Hybris) B2B/B2C integrations with Okta SSO, MuleSoft, SAP-PI order
 ###  Certifications
 
 <p align="left">
-  <a href="https://www.credly.com/badges/66b30f21-cbd7-4821-a8d3-d2888f6c0115"><img src="https://images.credly.com/size/120x120/images/f101c6ac-8a2d-4220-b381-70e3e6c364e3/blob" alt="Claude Certified Developer – Foundations" width="100"/></a>
-  <img src="https://images.credly.com/size/120x120/images/52c6e5ac-9516-4944-a4df-e31b23c9bbf2/blob" alt="AWS Certified Generative AI Developer – Professional" width="100"/>
-  <img src="https://images.credly.com/size/120x120/images/e5c85d7f-4e50-431e-b5af-fa9d9b0596e7/image.png" alt="AWS Certified Data Engineer – Associate" width="100"/>
-  <img src="https://images.credly.com/size/120x120/images/4d4693bb-530e-4bca-9327-de07f3aa2348/image.png" alt="AWS Certified AI Practitioner" width="100"/>
+  <a href="https://www.credly.com/badges/9ecfd867-7f58-4b39-bf4f-d4277cb46be8"><img src="https://images.credly.com/size/120x120/images/a6387cbd-5ac1-4894-833a-da2cbc28587e/blob" alt="Claude Certified Associate – Foundations" width="100"/></a>
+  <a href="https://www.credly.com/badges/7395ea4e-fb41-433b-95d3-da3706b271e3"><img src="https://images.credly.com/size/120x120/images/f101c6ac-8a2d-4220-b381-70e3e6c364e3/blob" alt="Claude Certified Developer – Foundations" width="100"/></a>
+  <a href="https://www.credly.com/badges/20465926-1c16-4620-b734-b5caa8df67ab"><img src="https://images.credly.com/size/120x120/images/52c6e5ac-9516-4944-a4df-e31b23c9bbf2/blob" alt="AWS Certified Generative AI Developer – Professional" width="100"/></a>
+  <a href="https://www.credly.com/badges/7c424892-234b-4b00-ac0f-f1833e8e9486"><img src="https://images.credly.com/size/120x120/images/e5c85d7f-4e50-431e-b5af-fa9d9b0596e7/image.png" alt="AWS Certified Data Engineer – Associate" width="100"/></a>
+  <a href="https://www.credly.com/badges/dfd66553-8a54-4706-b912-5aa37596f167"><img src="https://images.credly.com/size/120x120/images/4d4693bb-530e-4bca-9327-de07f3aa2348/image.png" alt="AWS Certified AI Practitioner" width="100"/></a>
 </p>
 
 | Active | Issued |
 | --- | --- |
-| [Claude Certified Developer – Foundations](https://www.credly.com/badges/66b30f21-cbd7-4821-a8d3-d2888f6c0115) (Anthropic) | Nov 2026 |
-| AWS Certified Generative AI Developer – Professional | May 2026 |
-| AWS Certified AI Practitioner | Feb 2026 |
-| AWS Certified Data Engineer – Associate | Apr 2025 |
+| [Claude Certified Associate – Foundations](https://www.credly.com/badges/9ecfd867-7f58-4b39-bf4f-d4277cb46be8) (Anthropic) | Nov 2026 |
+| [Claude Certified Developer – Foundations](https://www.credly.com/badges/7395ea4e-fb41-433b-95d3-da3706b271e3) (Anthropic) | Nov 2026 |
+| [AWS Certified Generative AI Developer – Professional](https://www.credly.com/badges/20465926-1c16-4620-b734-b5caa8df67ab) | May 2026 |
+| [AWS Certified AI Practitioner](https://www.credly.com/badges/dfd66553-8a54-4706-b912-5aa37596f167) | Feb 2026 |
+| [AWS Certified Data Engineer – Associate](https://www.credly.com/badges/7c424892-234b-4b00-ac0f-f1833e8e9486) | Apr 2025 |
 
 <details>
 <summary>Earlier certifications</summary>
