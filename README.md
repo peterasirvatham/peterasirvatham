@@ -9,6 +9,8 @@
 <p align="center">
   <img src="https://img.shields.io/badge/Experience-20%2B%20years-5F88E0?style=flat-square" alt="20+ years of experience"/>
   <img src="https://img.shields.io/badge/AWS%20Certified-3%20active-5F88E0?style=flat-square" alt="3 active AWS certifications"/>
+  <img src="https://img.shields.io/badge/Claude%20Certified-Developer%20Professional-D97757?style=flat-square" alt="Claude Certified Developer – Professional"/>
+  <img src="https://img.shields.io/badge/Claude%20Certified-Architect%20Professional-D97757?style=flat-square" alt="Claude Certified Architect – Professional"/>
   <img src="https://img.shields.io/badge/Claude%20Certified-Developer%20Foundations-D97757?style=flat-square" alt="Claude Certified Developer – Foundations"/>
   <img src="https://img.shields.io/badge/Claude%20Certified-Associate%20Foundations-D97757?style=flat-square" alt="Claude Certified Associate – Foundations"/>
   <img src="https://img.shields.io/badge/Location-Alpharetta%2C%20GA-01143E?style=flat-square" alt="Alpharetta, GA"/>
@@ -43,6 +45,8 @@ Faith is at the center of my life. I try to live with purpose and to be salt and
 
 -  **20+ years** in software, building enterprise systems since 2005
 -  Delivered for clients across the **US, India, the Netherlands** (Amstelveen), **Denmark** (Copenhagen), and the **UK** (Cardiff), including short-term onsite client assignments in Europe
+-  **Claude Certified Developer – Professional** (Anthropic, Dec 2026)
+-  **Claude Certified Architect – Professional** (Anthropic, Dec 2026)
 -  **Claude Certified Developer – Foundations** (Anthropic, Nov 2026)
 -  **3 active AWS certifications** (GenAI Developer – Professional, Data Engineer – Associate, AI Practitioner), plus 5 earlier AWS, MuleSoft, and SAP certifications
 -  **Hexaware Learning Ambassador** and **Hexaware MVP**
@@ -84,6 +88,8 @@ SAP Commerce (Hybris) B2B/B2C integrations with Okta SSO, MuleSoft, SAP-PI order
 ###  Certifications
 
 <p align="left">
+  <a href="https://www.credly.com/badges/c045210d-8e5b-4e09-8da1-b9c4ecdac56e"><img src="https://images.credly.com/size/120x120/images/85a28eb6-654c-4b2a-8940-e4b2ce807ff8/blob" alt="Claude Certified Developer – Professional" width="100"/></a>
+  <a href="https://www.credly.com/badges/9d27d89b-72a5-4fb0-a52a-b243b383f49a"><img src="https://images.credly.com/size/120x120/images/7583afbc-4aab-4c7d-8af4-d9af72786ab3/blob" alt="Claude Certified Architect – Professional" width="100"/></a>
   <a href="https://www.credly.com/badges/9ecfd867-7f58-4b39-bf4f-d4277cb46be8"><img src="https://images.credly.com/size/120x120/images/a6387cbd-5ac1-4894-833a-da2cbc28587e/blob" alt="Claude Certified Associate – Foundations" width="100"/></a>
   <a href="https://www.credly.com/badges/7395ea4e-fb41-433b-95d3-da3706b271e3"><img src="https://images.credly.com/size/120x120/images/f101c6ac-8a2d-4220-b381-70e3e6c364e3/blob" alt="Claude Certified Developer – Foundations" width="100"/></a>
   <a href="https://www.credly.com/badges/20465926-1c16-4620-b734-b5caa8df67ab"><img src="https://images.credly.com/size/120x120/images/52c6e5ac-9516-4944-a4df-e31b23c9bbf2/blob" alt="AWS Certified Generative AI Developer – Professional" width="100"/></a>
@@ -93,6 +99,8 @@ SAP Commerce (Hybris) B2B/B2C integrations with Okta SSO, MuleSoft, SAP-PI order
 
 | Active | Issued |
 | --- | --- |
+| [Claude Certified Developer – Professional](https://www.credly.com/badges/c045210d-8e5b-4e09-8da1-b9c4ecdac56e) (Anthropic) | Dec 2026 |
+| [Claude Certified Architect – Professional](https://www.credly.com/badges/9d27d89b-72a5-4fb0-a52a-b243b383f49a) (Anthropic) | Dec 2026 |
 | [Claude Certified Associate – Foundations](https://www.credly.com/badges/9ecfd867-7f58-4b39-bf4f-d4277cb46be8) (Anthropic) | Nov 2026 |
 | [Claude Certified Developer – Foundations](https://www.credly.com/badges/7395ea4e-fb41-433b-95d3-da3706b271e3) (Anthropic) | Nov 2026 |
 | [AWS Certified Generative AI Developer – Professional](https://www.credly.com/badges/20465926-1c16-4620-b734-b5caa8df67ab) | May 2026 |
