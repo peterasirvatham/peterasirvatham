@@ -9,11 +9,13 @@
 <p align="center">
   <img src="https://img.shields.io/badge/Experience-20%2B%20years-5F88E0?style=flat-square" alt="20+ years of experience"/>
   <img src="https://img.shields.io/badge/AWS%20Certified-3%20active-5F88E0?style=flat-square" alt="3 active AWS certifications"/>
-  <img src="https://img.shields.io/badge/Claude%20Certified-Developer%20Professional-D97757?style=flat-square" alt="Claude Certified Developer – Professional"/>
-  <img src="https://img.shields.io/badge/Claude%20Certified-Architect%20Professional-D97757?style=flat-square" alt="Claude Certified Architect – Professional"/>
-  <img src="https://img.shields.io/badge/Claude%20Certified-Developer%20Foundations-D97757?style=flat-square" alt="Claude Certified Developer – Foundations"/>
-  <img src="https://img.shields.io/badge/Claude%20Certified-Associate%20Foundations-D97757?style=flat-square" alt="Claude Certified Associate – Foundations"/>
+  <img src="https://img.shields.io/badge/Claude%20Certified-4%20active-D97757?style=flat-square" alt="4 active Claude certifications"/>
   <img src="https://img.shields.io/badge/Location-Alpharetta%2C%20GA-01143E?style=flat-square" alt="Alpharetta, GA"/>
+  <br/>
+  <img src="https://img.shields.io/badge/Cloud%20Architect-01143E?style=flat-square" alt="Cloud Architect"/>
+  <img src="https://img.shields.io/badge/Cloud%20Migrations-5F88E0?style=flat-square" alt="Cloud Migrations"/>
+  <img src="https://img.shields.io/badge/Full--Stack%20Development-01143E?style=flat-square" alt="Full-Stack Development"/>
+  <img src="https://img.shields.io/badge/Data%20Engineering-5F88E0?style=flat-square" alt="Data Engineering"/>
 </p>
 
 <p align="center">
